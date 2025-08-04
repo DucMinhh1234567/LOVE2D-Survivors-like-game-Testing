@@ -1,0 +1,107 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "test_map.tmx",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "D:/Code File/LOVE/Learn/maps/testMap.tmx": {
+            "scale": 0.4453125,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 593.9649122807017,
+                "y": 958.8771929824561
+            }
+        },
+        "D:/Code File/LOVE/Learn/maps/testMap.tmx#test-tiles": {
+            "scaleInDock": 1
+        },
+        "test_map.tmx": {
+            "expandedObjectLayers": [
+                9
+            ],
+            "scale": 0.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 731,
+                "y": 876
+            }
+        },
+        "test_map.tmx#Bridges": {
+            "scaleInDock": 1
+        },
+        "test_map.tmx#Flat Left Corner": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Flat Middle": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Flat Right Corner": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Flat Single": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Grass": {
+            "scaleInDock": 1
+        },
+        "test_map.tmx#Left Tall Corner": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Middle Tall": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Right Tall Corner": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Second": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Single Tall": {
+            "scaleInDock": 1
+        },
+        "test_map.tmx#Test": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "test_map.tmx#Tilemap_color3": {
+            "scaleInDock": 0.75
+        },
+        "test_map.tmx#Water": {
+            "scaleInDock": 1
+        }
+    },
+    "last.exportedFilePath": "D:/Code File/LOVE/Try For Real/Tiny Sword/maps",
+    "last.imagePath": "D:/Code File/LOVE/Try For Real/Tiny Sword/assets/Terrain",
+    "map.height": 128,
+    "map.lastUsedExportFilter": "Lua files (*.lua)",
+    "map.lastUsedFormat": "tmx",
+    "map.width": 128,
+    "openFiles": [
+        "test_map.tmx"
+    ],
+    "project": "test_Tiny_sword.tiled-project",
+    "recentFiles": [
+        "test_map.tmx",
+        "D:/Code File/LOVE/Learn/maps/testMap.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    }
+}
